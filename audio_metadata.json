@@ -681,6 +681,19 @@
     "source_url": "https://www.google.com/finance/beta/quote/2891:TPE?tab=earnings",
     "status": "ok"
   },
+  "2891_2026_q3": {
+    "captured_media_url": "https://files.quartr.com/audio-files/01a22b8a-81ec-76bc-916a-9cf669fe293b/master.m3u8?ref=R29vZ2xl",
+    "checked_at": "2026-11-30",
+    "duration_sec": 4511.979,
+    "file": "data/2891/2891_2026_q3.m4a",
+    "note": "Secondary source discovery: Google Finance earnings tab exposed Quartr replay audio; company IR/MOPS/TWSE sources remain primary.",
+    "release_url": "https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/2891_2026_q3.m4a",
+    "sha256": "4f1fd7992b9af95b436af26f2ea016cce049d7a62c59ccec3e50455637e6d228",
+    "size_bytes": 68854876,
+    "source": "google_finance_quartr",
+    "source_url": "https://www.google.com/finance/beta/quote/2891:TPE?tab=earnings",
+    "status": "ok"
+  },
   "3022_2026_q1": {
     "checked_at": "2026-07-18",
     "duration_sec": 2532.32,
