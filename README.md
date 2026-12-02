@@ -14,7 +14,7 @@
 | AVGO Broadcom Inc. | FY2026 Q4 | 財報 | 2026-12-09 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/AVGO/financials/) |
 | 3022 威強電 | 2026 Q3 | 受邀法說 | 2026-12-02 | [47.5 min](https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/3022_2026_q3.m4a) | - | - | [中](data/3022/3022_2026_q3_ir.pdf) | [EN](data/3022/3022_2026_q3_ir_en.pdf) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=3022) |
 | 6925 意藍 | 2026 Q3 | 受邀法說 | 2026-12-02 | 無 | - | - | [中](data/6925/6925_2026_q3_ir.pdf) | [EN](data/6925/6925_2026_q3_ir_en.pdf) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=6925) |
-| 6996 力領科技 | 2026 Q3 | 受邀法說 | 2026-12-02 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=6996) |
+| 6996 力領科技 | 2026 Q3 | 受邀法說 | 2026-12-02 | 無 | - | - | [中](data/6996/6996_2026_q3_ir.pdf) | [EN](data/6996/6996_2026_q3_ir_en.pdf) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=6996) |
 | 7734 印能科技 | 2026 Q3 | 受邀法說 | 2026-11-30 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=7734) |
 | 2882 國泰金 | 2026 Q3 | 財報 | 2026-11-27 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2882) |
 | 2882 國泰金 | 2026 Q3 | 法說會 | 2026-11-27 | [38.0 min](https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/2882_2026_q3.m4a) | [📝](data/2882/2882_2026_q3_FIN.srt) | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2882) |
