@@ -71,7 +71,7 @@ jobs:
 
       - name: Sync GT SRTs to Mac-mini
         if: steps.config.outputs.has_files == 'true'
-        uses: BetaHuhn/repo-file-sync-action@latest
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_ZHONGZHENG782_MONEY }}
           CONFIG_PATH: ${{ steps.config.outputs.config_path }}
