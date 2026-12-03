@@ -30,7 +30,7 @@ jobs:
       - name: Sync to Money biztrends.TW
         id: sync_biztrends
         continue-on-error: true  # retried below on failure (e.g. biztrends.TW ref-lock race)
-        uses: BetaHuhn/repo-file-sync-action@latest
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_WENCHIEHLEE_MONEY }}
           CONFIG_PATH: .github/sync-biztrends.yml
@@ -44,7 +44,7 @@ jobs:
 
       - name: Sync to Money biztrends.TW (retry)
         if: steps.sync_biztrends.outcome == 'failure'
-        uses: BetaHuhn/repo-file-sync-action@latest
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_WENCHIEHLEE_MONEY }}
           CONFIG_PATH: .github/sync-biztrends.yml
@@ -53,7 +53,7 @@ jobs:
           SKIP_PR: true
 
       - name: Sync earnings calendar to MOPS
-        uses: BetaHuhn/repo-file-sync-action@latest
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_WENCHIEHLEE_INVESTMENT }}
           CONFIG_PATH: .github/sync-mops.yml
