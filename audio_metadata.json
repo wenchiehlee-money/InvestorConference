@@ -487,6 +487,16 @@
     "source": "local_file",
     "status": "ok"
   },
+  "2449_2026_q3": {
+    "checked_at": "2026-12-03",
+    "duration_sec": 744.064,
+    "file": "data/2449/2449_2026_q3.m4a",
+    "release_url": "https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/2449_2026_q3.m4a",
+    "sha256": "7ef703e8256534a2cbea14b3fd3b71a152347e8d57e3f41635086e4a6be51691",
+    "size_bytes": 10599526,
+    "source": "local_file",
+    "status": "ok"
+  },
   "2451_2026_q2": {
     "captured_media_url": "https://www.youtube.com/watch?v=58x4SDIcB9s",
     "checked_at": "2026-10-03",
