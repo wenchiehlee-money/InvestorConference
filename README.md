@@ -125,7 +125,7 @@
 | 3035 智原 | 2026 Q3 | 法說會 | 2026-10-27 | [72.8 min](https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/3035_2026_q3.m4a) | [📝](data/3035/3035_2026_q3_FIN.srt) | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=3035) |
 | 3035 智原 | 2026 Q3 | 財報 | 2026-10-27 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=3035) |
 | 2337 旺宏 | 2026 Q3 | 財報 | 2026-10-27 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2337) |
-| 2337 旺宏 | 2026 Q3 | 法說會 | 2026-10-27 | 無 | - | - | [中](data/2337/2337_2026_q3_ir.pdf) | [EN](data/2337/2337_2026_q3_ir_en.pdf) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2337) |
+| 2337 旺宏 | 2026 Q3 | 法說會 | 2026-10-27 | [20.0 min](https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/2337_2026_q3.m4a) | - | - | [中](data/2337/2337_2026_q3_ir.pdf) | [EN](data/2337/2337_2026_q3_ir_en.pdf) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2337) |
 | 5274O 信驊 | 2026 Q3 | 財報 | 2026-10-26 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/5274.TWO/financials/) |
 | META Meta Platforms Inc. | 2026 Q3 | 法說會 | 2026-10-21 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/META/financials/) |
 | 2354 鴻準 | 2026 Q3 | 財報 | 2026-10-21 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2354) |
