@@ -1013,6 +1013,16 @@
     "source_url": "https://www.forcelead.com.tw/zh/index-zh/investor/financial-calendar/conference/",
     "status": "ok"
   },
+  "6996_2026_q3": {
+    "checked_at": "2026-12-09",
+    "duration_sec": 1297.255,
+    "file": "data/6996/6996_2026_q3.m4a",
+    "release_url": "https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/6996_2026_q3.m4a",
+    "sha256": "d3a98053fe5dd66ddc2d9bcf86e7263131c0b63a02e8c713e37a11def7aa2f8b",
+    "size_bytes": 17342709,
+    "source": "local_file",
+    "status": "ok"
+  },
   "7722_2026_q2": {
     "captured_media_url": "https://www.youtube.com/watch?v=PheojY8G5qg",
     "checked_at": "2026-10-03",
