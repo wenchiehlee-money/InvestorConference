@@ -6,6 +6,7 @@
 
 | 公司 | 季度 | 類型 | 法說日期 | 音檔 | FIN | GT | IR (TW) | IR (EN) | Digest(TW) | MOPS |
 |:-----|:----:|:----:|:--------:|-----:|:---:|:--:|:-------:|:-------:|:----------:|:----:|
+| 2408 南亞科 | 2026 Q4 | 財報 | 2027-01-13 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2408) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 法說會 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 財報 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
 | 8272 全景軟體 | 2026 Q3 | 受邀法說 | 2026-12-15 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=8272) |
