@@ -6,6 +6,9 @@
 
 | 公司 | 季度 | 類型 | 法說日期 | 音檔 | FIN | GT | IR (TW) | IR (EN) | Digest(TW) | MOPS |
 |:-----|:----:|:----:|:--------:|-----:|:---:|:--:|:-------:|:-------:|:----------:|:----:|
+| TSM Taiwan Semiconductor Manufacturing Company Limited | 2026 Q4 | 法說會 | 2027-01-14 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/TSM/financials/) |
+| 2330 台積電 | 2026 Q4 | 財報 | 2027-01-14 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2330) |
+| TSM Taiwan Semiconductor Manufacturing Company Limited | 2026 Q4 | 財報 | 2027-01-14 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/TSM/financials/) |
 | 2408 南亞科 | 2026 Q4 | 財報 | 2027-01-13 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2408) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 法說會 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 財報 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
