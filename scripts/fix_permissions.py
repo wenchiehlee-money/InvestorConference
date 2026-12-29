@@ -4,6 +4,14 @@ from pathlib import Path
 from audio_storage import AudioStorageClient
 from dotenv import load_dotenv
 
+import sys as _sys
+_sys.path.append("/app/projects/Secret-Deck/scripts")
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret()
 load_dotenv()
 
 def fix_all_permissions():

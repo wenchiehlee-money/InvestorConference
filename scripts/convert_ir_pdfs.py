@@ -28,6 +28,14 @@ if platform.system() == 'Windows':
         pass
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+import sys as _sys
+_sys.path.append("/app/projects/Secret-Deck/scripts")
+try:
+    from secret_loader import load_from_secret
+except ImportError:
+    pass
+else:
+    load_from_secret()
 load_dotenv(REPO_ROOT / ".env")
 
 # 透過 skills/mac-mini-ocr 技能進行轉錄
