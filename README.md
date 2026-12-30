@@ -6,6 +6,13 @@
 
 | 公司 | 季度 | 類型 | 法說日期 | 音檔 | FIN | GT | IR (TW) | IR (EN) | Digest(TW) | MOPS |
 |:-----|:----:|:----:|:--------:|-----:|:---:|:--:|:-------:|:-------:|:----------:|:----:|
+| MSFT Microsoft 微軟 | FY2027 Q2 | 法說會 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
+| MSFT Microsoft 微軟 | FY2027 Q2 | 財報 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
+| META Meta Platforms Inc. | 2026 Q4 | 法說會 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/META/financials/) |
+| ASML ASML Holding N.V. | 2026 Q4 | 法說會 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/ASML/financials/) |
+| 2303 聯電 | 2026 Q4 | 財報 | 2027-01-27 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2303) |
+| META Meta Platforms Inc. | 2026 Q4 | 財報 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/META/financials/) |
+| ASML ASML Holding N.V. | 2026 Q4 | 財報 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/ASML/financials/) |
 | 2337 旺宏 | 2026 Q4 | 財報 | 2027-01-26 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2337) |
 | 2308 台達電 | 2026 Q4 | 法說會 | 2027-01-15 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2308) |
 | TSM Taiwan Semiconductor Manufacturing Company Limited | 2026 Q4 | 法說會 | 2027-01-14 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/TSM/financials/) |
