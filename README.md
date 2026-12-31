@@ -6,6 +6,11 @@
 
 | 公司 | 季度 | 類型 | 法說日期 | 音檔 | FIN | GT | IR (TW) | IR (EN) | Digest(TW) | MOPS |
 |:-----|:----:|:----:|:--------:|-----:|:---:|:--:|:-------:|:-------:|:----------:|:----:|
+| AAPL Apple 蘋果 | FY2027 Q1 | 法說會 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/AAPL/financials/) |
+| AAPL Apple 蘋果 | FY2027 Q1 | 財報 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/AAPL/financials/) |
+| INTC Intel Corporation | 2026 Q4 | 法說會 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/INTC/financials/) |
+| 3443 創意 | 2026 Q4 | 財報 | 2027-01-28 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=3443) |
+| INTC Intel Corporation | 2026 Q4 | 財報 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/INTC/financials/) |
 | MSFT Microsoft 微軟 | FY2027 Q2 | 法說會 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
 | MSFT Microsoft 微軟 | FY2027 Q2 | 財報 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
 | META Meta Platforms Inc. | 2026 Q4 | 法說會 | 2027-01-27 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/META/financials/) |
