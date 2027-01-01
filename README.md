@@ -6,6 +6,8 @@
 
 | 公司 | 季度 | 類型 | 法說日期 | 音檔 | FIN | GT | IR (TW) | IR (EN) | Digest(TW) | MOPS |
 |:-----|:----:|:----:|:--------:|-----:|:---:|:--:|:-------:|:-------:|:----------:|:----:|
+| 2412 中華電 | 2026 Q4 | 法說會 | 2027-01-29 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2412) |
+| 2412 中華電 | 2026 Q4 | 財報 | 2027-01-29 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2412) |
 | AAPL Apple 蘋果 | FY2027 Q1 | 法說會 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/AAPL/financials/) |
 | AAPL Apple 蘋果 | FY2027 Q1 | 財報 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/AAPL/financials/) |
 | INTC Intel Corporation | 2026 Q4 | 法說會 | 2027-01-28 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/INTC/financials/) |
@@ -26,6 +28,8 @@
 | TSM Taiwan Semiconductor Manufacturing Company Limited | 2026 Q4 | 財報 | 2027-01-14 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/TSM/financials/) |
 | 2308 台達電 | 2026 Q4 | 財報 | 2027-01-13 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2308) |
 | 2408 南亞科 | 2026 Q4 | 財報 | 2027-01-13 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2408) |
+| 2454 聯發科 | 2026 Q4 | 法說會 | 2027-01-05 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2454) |
+| 2454 聯發科 | 2026 Q4 | 財報 | 2027-01-04 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2454) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 法說會 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
 | MU Micron Technology, Inc. | FY2027 Q1 | 財報 | 2026-12-17 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MU/financials/) |
 | 8272 全景軟體 | 2026 Q3 | 受邀法說 | 2026-12-15 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=8272) |
