@@ -13,7 +13,7 @@ import json
 import datetime
 import requests
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 from audio_storage_bridge import upload_and_update_manifest, get_audio_link_for_readme
 
 # Suppress InsecureRequestWarning for MOPS (Taiwan gov site SSL quirks on Windows)
@@ -1160,7 +1160,8 @@ def scrape_playwright_direct_ir(stock_id: str, ir_url: str, year: str, quarter: 
             page.goto(ir_url, wait_until="domcontentloaded", timeout=30000)
             page.wait_for_timeout(3000)  # let lazy JS finish
 
-            if "zucast.com" in ir_url.lower():
+            ir_host = (urlparse(ir_url).hostname or "").lower()
+            if ir_host == "zucast.com" or ir_host.endswith(".zucast.com"):
                 try:
                     if page.locator('input[name="agreement"]').count():
                         page.locator('input[name="agreement"]').check()
@@ -1493,9 +1494,10 @@ def download_audio(source: str, output_path: Path,
         
         print(f"[CCDNTech] Patched HLS stream URL to: {source}")
 
+    source_host = (urlparse(source).hostname or "").lower()
     is_quartr_hls = (
         source.startswith(("http://", "https://"))
-        and "files.quartr.com" in source.lower()
+        and source_host == "files.quartr.com"
         and ".m3u8" in source.lower()
     )
     is_direct_media = is_quartr_hls or (

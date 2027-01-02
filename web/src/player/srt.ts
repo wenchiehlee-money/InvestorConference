@@ -57,6 +57,16 @@ function parseTurboscribe(text: string): SrtCue[] {
 
 // ── Standard SRT format ───────────────────────────────────────────────────────
 
+function stripHtmlTags(input: string): string {
+  let current = input
+  let previous = ''
+  while (current !== previous) {
+    previous = current
+    current = current.replace(/<[^>]*>/g, '')
+  }
+  return current.replace(/[<>]/g, '')
+}
+
 function parseStandardSrt(text: string): SrtCue[] {
   const blocks = text.split(/\n{2,}/)
   const cues: SrtCue[] = []
@@ -75,7 +85,7 @@ function parseStandardSrt(text: string): SrtCue[] {
 
     const startSec = +m[1] * 3600 + +m[2] * 60 + +m[3] + +m[4] / 1000
     const endSec   = +m[5] * 3600 + +m[6] * 60 + +m[7] + +m[8] / 1000
-    const lineText = lines.slice(2).join(' ').replace(/<[^>]+>/g, '')
+    const lineText = stripHtmlTags(lines.slice(2).join(' '))
 
     cues.push({ index, startSec, endSec, text: lineText })
   }
