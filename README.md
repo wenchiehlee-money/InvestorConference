@@ -394,9 +394,9 @@
 | 2395 研華 | 2026 Q1 | 法說會 | 2026-04-30 | 無 | - | - | - | [EN](data/2395/2395_2026_q1_ir_en.pdf) ([MD](data/2395/2395_2026_q1_ir_en.md)) | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2395) |
 | 2379 瑞昱 | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2379) |
 | 2360 致茂 | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | - | - | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2360) |
+| AMZN Amazon.com Inc. | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | [EN](data/AMZN/AMZN_2026_q1_report_en.pdf) ([MD](data/AMZN/AMZN_2026_q1_report_en.md)) | - | [↗](https://finance.yahoo.com/quote/AMZN/financials/) |
 | 2454 聯發科 | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | - | [📊](data/reports/conference-digests/2454/2454_2026_q1_digest.md) | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2454) |
 | 2454 聯發科 | 2026 Q1 | 法說會 | 2026-04-30 | [63.0 min](https://github.com/wenchiehlee-money/InvestorConference/releases/download/audio-files/2454_2026_q1.m4a) | [📝](data/2454/2454_2026_q1_FIN.srt) | [✅](data/2454/2454_2026_q1_GT.srt) | [中](data/2454/2454_2026_q1_ir.pdf) ([MD](data/2454/2454_2026_q1_ir.md)) | [EN](data/2454/2454_2026_q1_ir_en.pdf) ([MD](data/2454/2454_2026_q1_ir_en.md)) | [📊](data/reports/conference-digests/2454/2454_2026_q1_digest.md) | [↗](https://mops.twse.com.tw/mops/web/t100sb07_1?step=1&firstin=1&co_id=2454) |
-| AMZN Amazon.com Inc. | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | [EN](data/AMZN/AMZN_2026_q1_report_en.pdf) ([MD](data/AMZN/AMZN_2026_q1_report_en.md)) | - | [↗](https://finance.yahoo.com/quote/AMZN/financials/) |
 | SNDK Sandisk Corp | 2026 Q1 | 財報 | 2026-04-30 | - | - | - | - | [EN](data/SNDK/SNDK_2026_q1_report_en.md) | - | [↗](https://finance.yahoo.com/quote/SNDK/financials/) |
 | MSFT Microsoft 微軟 | FY2026 Q3 | 法說會 | 2026-04-29 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
 | MSFT Microsoft 微軟 | FY2026 Q3 | 財報 | 2026-04-29 | - | - | - | - | - | - | [↗](https://finance.yahoo.com/quote/MSFT/financials/) |
